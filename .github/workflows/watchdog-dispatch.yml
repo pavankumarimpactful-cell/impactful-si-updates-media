@@ -4,6 +4,9 @@ on:
   schedule:
     - cron: '48 0,12 * * *'
     - cron: '5 1,13 * * *'
+    # Temporary live schedule verification canary
+    - cron: '40 15 * * *'
+    - cron: '47 15 * * *'
   workflow_dispatch:
 
 jobs:
